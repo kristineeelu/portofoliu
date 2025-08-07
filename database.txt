@@ -1,0 +1,18 @@
+CREATE DATABASE IF NOT EXISTS aroma_bomb_db;
+
+USE aroma_bomb_db;
+
+CREATE TABLE IF NOT EXISTS products (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(255) NOT NULL,
+    price DECIMAL(10, 2) NOT NULL,
+    image_url VARCHAR(255),
+    is_popular BOOLEAN DEFAULT FALSE,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+INSERT INTO products (name, price, image_url, is_popular) VALUES
+('Blueberry Borage Tea Bomb', 8.20, 'https://placehold.co/209x269', TRUE),
+('Blue Moon Latte Bomb', 9.10, 'https://placehold.co/209x269', TRUE),
+('Earl Grey Rose Tea Bomb', 9.10, 'https://placehold.co/209x269', TRUE),
+('London Fog Tea Bomb', 7.50, 'https://placehold.co/209x269', TRUE);
